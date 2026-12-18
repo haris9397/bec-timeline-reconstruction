@@ -1,0 +1,6 @@
+__pycache__/
+my_answers.json
+# Rebuilt locally by generate.py and solution/solve.py
+evidence/
+solution/answers.json
+solution/timeline.csv
